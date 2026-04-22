@@ -1,0 +1,15 @@
+/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/tyro/_parsers.py:353: UserWarning: The field `env-episode-length` is annotated with type `<class 'int'>`, but the default value `None` has type `<class 'NoneType'>`. We'll try to handle this gracefully, but it may cause unexpected behavior.
+  warnings.warn(message)
+wandb: Tracking run with wandb version 0.26.0
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in wandb/offline-run-20260422_092239-2ahj0el1
+Traceback (most recent call last):
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/ppo_pd.py", line 670, in <module>
+    main(args)
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/ppo_pd.py", line 215, in main
+    env_class, default_config = make_env(args)
+                                ^^^^^^^^^^^^^^
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/builderbench/env_utils.py", line 184, in make_env
+    default_config.sim_dt, default_config.ctrl_dt = _TIME_STEPS[args.env_id]
+                                                    ~~~~~~~~~~~^^^^^^^^^^^^^
+KeyError: 'creative-9-task1'

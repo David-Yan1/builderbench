@@ -7,5 +7,6 @@ MUJOCO_LOG.txt
 *videos/
 *wandb/
 ml4rl/
+uv_env/
 tmp/
 results/

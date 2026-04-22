@@ -1,0 +1,10 @@
+Starting PPO-PD (duration=10) on creative-9-task1
+Job ID: 7236349, Node: della-k11g2, GPU: 0
+Total number of training steps = 305
+Total number of gradient steps per training step = 256
+Total number of env steps per training step = 327680
+Data to update ratio = 1280.0
+[1;34mwandb[0m: 
+[1;34mwandb[0m: You can sync this run to the cloud by running:
+[1;34mwandb[0m: [1mwandb sync wandb/offline-run-20260422_091657-hgzkt9ur[0m
+Job completed.
