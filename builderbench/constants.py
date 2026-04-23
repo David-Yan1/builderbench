@@ -54,6 +54,10 @@ _MJX_PARAMS = {
     'sparse-creative-8-task1': [36, 1024],
     'truncated-reward-creative-8-task1': [36, 1024],
 
+    'creative-9-task1': [40, 1296],
+    'sparse-creative-9-task1': [40, 1296],
+    'truncated-reward-creative-9-task1': [40, 1296],
+
     # planar tasks
     'planar-4-cube-1': [16, 84],
     'planar-4-cube-2': [16, 128],
@@ -138,6 +142,10 @@ _TIME_STEPS = {
     'creative-8-task1': [0.005, 0.02],
     'sparse-creative-8-task1': [0.005, 0.02],
     'truncated-reward-creative-8-task1': [0.005, 0.02],
+
+    'creative-9-task1': [0.005, 0.02],
+    'sparse-creative-9-task1': [0.005, 0.02],
+    'truncated-reward-creative-9-task1': [0.005, 0.02],
 
     # planar tasks
     'planar-4-cube-1': [0.005, 0.02],

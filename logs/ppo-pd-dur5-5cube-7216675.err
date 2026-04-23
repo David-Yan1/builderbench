@@ -1,0 +1,35 @@
+/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/tyro/_parsers.py:353: UserWarning: The field `env-episode-length` is annotated with type `<class 'int'>`, but the default value `None` has type `<class 'NoneType'>`. We'll try to handle this gracefully, but it may cause unexpected behavior.
+  warnings.warn(message)
+wandb: Tracking run with wandb version 0.26.0
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in wandb/offline-run-20260421_181608-futwocg4
+wandb: 
+wandb: Run history:
+wandb:        eval/avg_episode_length ██████▁████▆█▇██████████████████████████
+wandb:      eval/episode_easy_success ▁▁▁▁▁▁▁▁▁▂▂▂▃▃▃▅▄▅▆▆▆█▇█▁▁▂▃▄▆▆▆▇▃▇█████
+wandb: eval/episode_easy_success_rate ▁▁▁▁▁▁▁▁▂▂▂▂▄▅▅▅▆▆▆▇▇▇███▃▄▅▇▅██▄▇██████
+wandb:     eval/episode_obj_goal_dist ██▆▄▄▄▄▃▃▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▅▃▂▂▂▂▁▃▂▂▁▁▁▁▁
+wandb:        eval/episode_obj_lifted ▁▁▂▃▃▂▃▄▅▅▆▆▆▆▇▇▇▇▇▇████▂▅▅▆▆▇▇▇█▆▇█████
+wandb:         eval/episode_obj_moved ▂▁▆▇▆▇▇▇▇▇▇▇▇▇▇▇▇▆▆▆▆▇▇▄▅▆▇▇▇▇▇▇▇▇▆▆▇▇██
+wandb:     eval/episode_out_of_bounds ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:            eval/episode_reward ▁▁▃▄▄▄▅▅▆▆▆▆▆▇▇▇▇▇▇▇▇██▇█▄▆▆▆▇▇▇█▆▇█████
+wandb:           eval/episode_success ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▂▃▁▁▂▁▁▃▄▇█▇
+wandb:      eval/episode_success_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▂▁▂▁▁▁▁▂▄▂▄▁▂▂▆▇███
+wandb:                            +18 ...
+wandb: 
+wandb: Run summary:
+wandb:        eval/avg_episode_length 70
+wandb:      eval/episode_easy_success 191.45312
+wandb: eval/episode_easy_success_rate 1
+wandb:     eval/episode_obj_goal_dist 117.04153
+wandb:        eval/episode_obj_lifted 1088.89062
+wandb:         eval/episode_obj_moved 338.82812
+wandb:     eval/episode_out_of_bounds 0
+wandb:            eval/episode_reward 1288.10925
+wandb:           eval/episode_success 137.79688
+wandb:      eval/episode_success_rate 0.88281
+wandb:                            +18 ...
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync wandb/offline-run-20260421_181608-futwocg4
+wandb: Find logs at: wandb/offline-run-20260421_181608-futwocg4/logs
