@@ -8,7 +8,9 @@ Usage:
 """
 
 import os
-os.environ["MUJOCO_GL"] = "egl"
+import sys
+if sys.platform != "darwin":
+    os.environ["MUJOCO_GL"] = "egl"
 
 import argparse
 import re
