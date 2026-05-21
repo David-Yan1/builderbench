@@ -1,0 +1,27 @@
+/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/tyro/_parsers.py:353: UserWarning: The field `env-episode-length` is annotated with type `<class 'int'>`, but the default value `None` has type `<class 'NoneType'>`. We'll try to handle this gracefully, but it may cause unexpected behavior.
+  warnings.warn(message)
+wandb: Tracking run with wandb version 0.26.0
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in wandb/offline-run-20260428_110751-afnsjhuj
+Warp CUDA error 901: operation failed due to a previous error during capture (in function wp_cuda_graph_insert_if_else, /builds/omniverse/warp/warp/native/warp.cu:3036)
+Traceback (most recent call last):
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/crl_noisy_goal.py", line 640, in <module>
+    main(args)
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/crl_noisy_goal.py", line 587, in main
+    metrics = jax.tree_util.tree_map(
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/jax/_src/tree_util.py", line 397, in tree_map
+    return treedef.unflatten(f(*xs) for xs in zip(*all_leaves))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/jax/_src/tree_util.py", line 397, in <genexpr>
+    return treedef.unflatten(f(*xs) for xs in zip(*all_leaves))
+                             ^^^^^^
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/crl_noisy_goal.py", line 588, in <lambda>
+    lambda x: x / args.num_training_steps_per_eval, metrics
+              ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/jax/_src/numpy/array_methods.py", line 787, in _operator_truediv
+    return ufuncs.true_divide(self, cast(ArrayLike, other))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+jax.errors.JaxRuntimeError: CANCELLED: Callback registry is closed. This usually means that the stream is in an error state or being destroyed.
+--------------------
+For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.

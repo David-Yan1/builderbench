@@ -1,0 +1,8 @@
+/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/tyro/_parsers.py:353: UserWarning: The field `env-episode-length` is annotated with type `<class 'int'>`, but the default value `None` has type `<class 'NoneType'>`. We'll try to handle this gracefully, but it may cause unexpected behavior.
+  warnings.warn(message)
+wandb: Tracking run with wandb version 0.26.0
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in wandb/offline-run-20260507_154927-hv232ff7
+/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/jax/_src/abstract_arrays.py:144: RuntimeWarning: overflow encountered in cast
+  return literals.TypedNdArray(np.asarray(x, dtype))
+[2026-05-08T15:54:38.018] error: *** JOB 7813996 ON della-k17g3 CANCELLED AT 2026-05-08T15:54:38 DUE TO TIME LIMIT ***

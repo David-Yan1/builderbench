@@ -1,0 +1,15 @@
+/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/tyro/_parsers.py:353: UserWarning: The field `env-episode-length` is annotated with type `<class 'int'>`, but the default value `None` has type `<class 'NoneType'>`. We'll try to handle this gracefully, but it may cause unexpected behavior.
+  warnings.warn(message)
+wandb: Tracking run with wandb version 0.26.0
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in wandb/offline-run-20260425_033511-n23hr4rn
+Warp CUDA error 901: operation failed due to a previous error during capture (in function wp_memcpy_d2d, /builds/omniverse/warp/warp/native/warp.cu:785)
+Traceback (most recent call last):
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/ppo_pd.py", line 670, in <module>
+    main(args)
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/ppo_pd.py", line 640, in main
+    metrics = evaluator.run_evaluation(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/utils/evaluation.py", line 123, in run_evaluation
+    eval_metrics.active_episodes.block_until_ready()
+jax.errors.JaxRuntimeError: UNKNOWN: FFI callback error: RuntimeError: Warp copy error: Warp CUDA error 901: operation failed due to a previous error during capture (in function wp_memcpy_d2d, /builds/omniverse/warp/warp/native/warp.cu:785)

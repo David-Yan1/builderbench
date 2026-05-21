@@ -1,0 +1,810 @@
+Starting CRL-hindgoal (50M) on creative-3-task1
+Job ID: 7534938, Node: della-k18g2, GPU: 0
+Warp 1.9.0 initialized:
+   CUDA Toolkit 12.8, Driver 13.2
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA H100 80GB HBM3" (79 GiB, sm_90, mempool enabled)
+   Kernel cache:
+     /home/vb5676/.cache/warp/1.9.0
+Module mujoco.mjx.third_party.mujoco_warp._src.smooth f8aea15 load on device 'cuda:0' took 8.92 ms  (cached)
+Module mujoco.mjx.third_party.mujoco_warp._src.collision_driver abf11d9 load on device 'cuda:0' took 0.88 ms  (cached)
+Module _nxn_broadphase__locals__kernel_693f1c65 693f1c6 load on device 'cuda:0' took 0.61 ms  (cached)
+Module mujoco.mjx.third_party.mujoco_warp._src.collision_primitive._create_narrowphase_kernel 64aeafa load on device 'cuda:0' took 2.98 ms  (cached)
+Module mujoco.mjx.third_party.mujoco_warp._src.constraint 314db63 load on device 'cuda:0' took 4.41 ms  (cached)
+Module mujoco.mjx.third_party.mujoco_warp._src.forward ea0168c load on device 'cuda:0' took 3.08 ms  (cached)
+Module _create_actuator_velocity_kernel__locals__actuator_velocity_747fe7bc 961378a load on device 'cuda:0' took 2.90 ms  (cached)
+Module mujoco.mjx.third_party.mujoco_warp._src.passive c66cecd load on device 'cuda:0' took 2.55 ms  (cached)
+Module mujoco.mjx.third_party.mujoco_warp._src.support 7c13e07 load on device 'cuda:0' took 1.12 ms  (cached)
+Module _tile_cholesky_factorize_solve__locals__cholesky_factorize_solve_af394a3b af394a3 load on device 'cuda:0' took 37.08 ms  (cached)
+Module mujoco.mjx.third_party.mujoco_warp._src.solver 47b3798 load on device 'cuda:0' took 4.21 ms  (cached)
+Module mul_m_dense__locals__kernel_7ee1afb4 7ee1afb load on device 'cuda:0' took 51.73 ms  (cached)
+Module update_constraint_gauss_cost__locals__kernel_23e81711 23e8171 load on device 'cuda:0' took 3.08 ms  (cached)
+Module update_gradient_cholesky__locals__kernel_52c4db17 2d080a3 load on device 'cuda:0' took 39.82 ms  (cached)
+Module linesearch_jv_fused__locals__kernel_7c973737 7c97373 load on device 'cuda:0' took 2.75 ms  (cached)
+Module mujoco.mjx.third_party.mujoco_warp._src.derivative 6c438d9 load on device 'cuda:0' took 0.78 ms  (cached)
+
+Parameters — actor: 3274762, critic: 6502528
+
+prefilling replay buffer....
+Module mujoco.mjx.warp.ffi 441c945 load on device 'cuda:0' took 0.62 ms  (cached)
+
+Evaluation step 1:
+
+{'buffer_current_size': Array(1984, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(0., dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0., dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(130.01782, dtype=float32),
+ 'eval/episode_obj_lifted': Array(211.46875, dtype=float32),
+ 'eval/episode_obj_moved': Array(233.53125, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(244.73969, dtype=float32),
+ 'eval/episode_success': Array(0., dtype=float32),
+ 'eval/episode_success_rate': Array(0., dtype=float32),
+ 'eval/epoch_eval_time': 8.529664039611816,
+ 'eval/sps': 750.3226352501526,
+ 'eval/walltime': 8.529664039611816,
+ 'training/actor_loss': Array(5.075961, dtype=float32),
+ 'training/categorical_accuracy': Array(0.19806825, dtype=float32),
+ 'training/critic_loss': Array(5.1494656, dtype=float32),
+ 'training/data_collection_time_fraction': 0.38049063543843614,
+ 'training/env_steps': Array(2.031616e+06, dtype=float32),
+ 'training/learning_time_fraction': 0.17834872686713177,
+ 'training/logits_neg': Array(-8.966406, dtype=float32),
+ 'training/logits_pos': Array(-5.303912, dtype=float32),
+ 'training/logsumexp': Array(-0.18119735, dtype=float32),
+ 'training/obj_lifted': Array(2.7381542, dtype=float32),
+ 'training/obj_moved': Array(4.866837, dtype=float32),
+ 'training/sample_entropy': Array(1.0512822, dtype=float32),
+ 'training/sps': 7885.130437912119,
+ 'training/walltime': 124.67009997367859}
+
+Evaluation step 2:
+
+{'buffer_current_size': Array(2944, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(0., dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0., dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(101.63788, dtype=float32),
+ 'eval/episode_obj_lifted': Array(206.44531, dtype=float32),
+ 'eval/episode_obj_moved': Array(237.48438, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(328.29694, dtype=float32),
+ 'eval/episode_success': Array(0., dtype=float32),
+ 'eval/episode_success_rate': Array(0., dtype=float32),
+ 'eval/epoch_eval_time': 1.3139212131500244,
+ 'eval/sps': 4870.916106648811,
+ 'eval/walltime': 9.84358525276184,
+ 'training/actor_loss': Array(4.2239823, dtype=float32),
+ 'training/categorical_accuracy': Array(0.35578614, dtype=float32),
+ 'training/critic_loss': Array(3.971096, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9964625065217635,
+ 'training/env_steps': Array(3.014656e+06, dtype=float32),
+ 'training/learning_time_fraction': 0.0011857092272470773,
+ 'training/logits_neg': Array(-10.065361, dtype=float32),
+ 'training/logits_pos': Array(-4.5069857, dtype=float32),
+ 'training/logsumexp': Array(-0.5808358, dtype=float32),
+ 'training/obj_lifted': Array(2.7836237, dtype=float32),
+ 'training/obj_moved': Array(4.8741784, dtype=float32),
+ 'training/sample_entropy': Array(0.8533826, dtype=float32),
+ 'training/sps': 22155.20839031094,
+ 'training/walltime': 169.04070496559143}
+
+Evaluation step 3:
+
+{'buffer_current_size': Array(3904, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(2.5390625, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.0390625, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(90.47439, dtype=float32),
+ 'eval/episode_obj_lifted': Array(231.51562, dtype=float32),
+ 'eval/episode_obj_moved': Array(236.89844, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(360.03683, dtype=float32),
+ 'eval/episode_success': Array(0., dtype=float32),
+ 'eval/episode_success_rate': Array(0., dtype=float32),
+ 'eval/epoch_eval_time': 1.3382155895233154,
+ 'eval/sps': 4782.488001264234,
+ 'eval/walltime': 11.181800842285156,
+ 'training/actor_loss': Array(4.0319004, dtype=float32),
+ 'training/categorical_accuracy': Array(0.37860718, dtype=float32),
+ 'training/critic_loss': Array(3.754702, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9963303938803434,
+ 'training/env_steps': Array(3.997696e+06, dtype=float32),
+ 'training/learning_time_fraction': 0.0012798480683623018,
+ 'training/logits_neg': Array(-10.285862, dtype=float32),
+ 'training/logits_pos': Array(-4.3817472, dtype=float32),
+ 'training/logsumexp': Array(-0.6841924, dtype=float32),
+ 'training/obj_lifted': Array(3.3316255, dtype=float32),
+ 'training/obj_moved': Array(4.869576, dtype=float32),
+ 'training/sample_entropy': Array(0.6715771, dtype=float32),
+ 'training/sps': 22339.658169852697,
+ 'training/walltime': 213.04495930671692}
+
+Evaluation step 4:
+
+{'buffer_current_size': Array(4864, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(16.40625, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.4296875, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(71.81547, dtype=float32),
+ 'eval/episode_obj_lifted': Array(256.40625, dtype=float32),
+ 'eval/episode_obj_moved': Array(241.23438, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(434.66656, dtype=float32),
+ 'eval/episode_success': Array(0.0078125, dtype=float32),
+ 'eval/episode_success_rate': Array(0.0078125, dtype=float32),
+ 'eval/epoch_eval_time': 1.3572666645050049,
+ 'eval/sps': 4715.359308064993,
+ 'eval/walltime': 12.539067506790161,
+ 'training/actor_loss': Array(3.8811014, dtype=float32),
+ 'training/categorical_accuracy': Array(0.3937083, dtype=float32),
+ 'training/critic_loss': Array(3.5960436, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9962904228230883,
+ 'training/env_steps': Array(4.980736e+06, dtype=float32),
+ 'training/learning_time_fraction': 0.0013147333510122256,
+ 'training/logits_neg': Array(-10.431928, dtype=float32),
+ 'training/logits_pos': Array(-4.277953, dtype=float32),
+ 'training/logsumexp': Array(-0.74825466, dtype=float32),
+ 'training/obj_lifted': Array(3.8218336, dtype=float32),
+ 'training/obj_moved': Array(4.8670692, dtype=float32),
+ 'training/sample_entropy': Array(0.519081, dtype=float32),
+ 'training/sps': 22254.702814792814,
+ 'training/walltime': 257.2171959877014}
+
+Evaluation step 5:
+
+{'buffer_current_size': Array(5824, dtype=int32),
+ 'eval/avg_episode_length': Array(49.773438, dtype=float32),
+ 'eval/episode_easy_success': Array(20.171875, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.609375, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(67.82649, dtype=float32),
+ 'eval/episode_obj_lifted': Array(263.60156, dtype=float32),
+ 'eval/episode_obj_moved': Array(240.52344, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(445.7295, dtype=float32),
+ 'eval/episode_success': Array(0.1640625, dtype=float32),
+ 'eval/episode_success_rate': Array(0.015625, dtype=float32),
+ 'eval/epoch_eval_time': 1.3860948085784912,
+ 'eval/sps': 4617.288774469559,
+ 'eval/walltime': 13.925162315368652,
+ 'training/actor_loss': Array(3.7799516, dtype=float32),
+ 'training/categorical_accuracy': Array(0.40499675, dtype=float32),
+ 'training/critic_loss': Array(3.476253, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9963985349678535,
+ 'training/env_steps': Array(5.963776e+06, dtype=float32),
+ 'training/learning_time_fraction': 0.0012156199257193306,
+ 'training/logits_neg': Array(-10.561615, dtype=float32),
+ 'training/logits_pos': Array(-4.1913176, dtype=float32),
+ 'training/logsumexp': Array(-0.78762364, dtype=float32),
+ 'training/obj_lifted': Array(4.0793996, dtype=float32),
+ 'training/obj_moved': Array(4.8615675, dtype=float32),
+ 'training/sample_entropy': Array(0.516904, dtype=float32),
+ 'training/sps': 22145.076600248547,
+ 'training/walltime': 301.60810136795044}
+
+Evaluation step 6:
+
+{'buffer_current_size': Array(6784, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(21.5625, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.5859375, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(66.12463, dtype=float32),
+ 'eval/episode_obj_lifted': Array(242.48438, dtype=float32),
+ 'eval/episode_obj_moved': Array(240.16406, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(456.00323, dtype=float32),
+ 'eval/episode_success': Array(0.703125, dtype=float32),
+ 'eval/episode_success_rate': Array(0.0234375, dtype=float32),
+ 'eval/epoch_eval_time': 1.4018800258636475,
+ 'eval/sps': 4565.297944135549,
+ 'eval/walltime': 15.3270423412323,
+ 'training/actor_loss': Array(3.701167, dtype=float32),
+ 'training/categorical_accuracy': Array(0.41276553, dtype=float32),
+ 'training/critic_loss': Array(3.3833556, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9963671402147622,
+ 'training/env_steps': Array(6.946816e+06, dtype=float32),
+ 'training/learning_time_fraction': 0.001269595248260995,
+ 'training/logits_neg': Array(-10.665824, dtype=float32),
+ 'training/logits_pos': Array(-4.1162953, dtype=float32),
+ 'training/logsumexp': Array(-0.8092017, dtype=float32),
+ 'training/obj_lifted': Array(4.3752356, dtype=float32),
+ 'training/obj_moved': Array(4.8567824, dtype=float32),
+ 'training/sample_entropy': Array(0.5296782, dtype=float32),
+ 'training/sps': 22146.07049684168,
+ 'training/walltime': 345.9970145225525}
+
+Evaluation step 7:
+
+{'buffer_current_size': Array(7744, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(28.421875, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.7421875, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(65.44359, dtype=float32),
+ 'eval/episode_obj_lifted': Array(254.69531, dtype=float32),
+ 'eval/episode_obj_moved': Array(240.76562, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(461.10565, dtype=float32),
+ 'eval/episode_success': Array(0.28125, dtype=float32),
+ 'eval/episode_success_rate': Array(0.0234375, dtype=float32),
+ 'eval/epoch_eval_time': 1.4102115631103516,
+ 'eval/sps': 4538.3261401460995,
+ 'eval/walltime': 16.73725390434265,
+ 'training/actor_loss': Array(3.640915, dtype=float32),
+ 'training/categorical_accuracy': Array(0.4192373, dtype=float32),
+ 'training/critic_loss': Array(3.31079, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9964265672716417,
+ 'training/env_steps': Array(7.929856e+06, dtype=float32),
+ 'training/learning_time_fraction': 0.0011882574356115376,
+ 'training/logits_neg': Array(-10.7645645, dtype=float32),
+ 'training/logits_pos': Array(-4.057383, dtype=float32),
+ 'training/logsumexp': Array(-0.82580876, dtype=float32),
+ 'training/obj_lifted': Array(4.605191, dtype=float32),
+ 'training/obj_moved': Array(4.856935, dtype=float32),
+ 'training/sample_entropy': Array(0.55765814, dtype=float32),
+ 'training/sps': 22303.796455405773,
+ 'training/walltime': 390.07202219963074}
+
+Evaluation step 8:
+
+{'buffer_current_size': Array(8704, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(39.75, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.8359375, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(60.871178, dtype=float32),
+ 'eval/episode_obj_lifted': Array(282.5078, dtype=float32),
+ 'eval/episode_obj_moved': Array(240.53906, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(479.78375, dtype=float32),
+ 'eval/episode_success': Array(3.7265625, dtype=float32),
+ 'eval/episode_success_rate': Array(0.125, dtype=float32),
+ 'eval/epoch_eval_time': 1.4274837970733643,
+ 'eval/sps': 4483.413411151369,
+ 'eval/walltime': 18.164737701416016,
+ 'training/actor_loss': Array(3.5855918, dtype=float32),
+ 'training/categorical_accuracy': Array(0.42337346, dtype=float32),
+ 'training/critic_loss': Array(3.2544422, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9963305591045325,
+ 'training/env_steps': Array(8.912896e+06, dtype=float32),
+ 'training/learning_time_fraction': 0.0012815794476923423,
+ 'training/logits_neg': Array(-10.83745, dtype=float32),
+ 'training/logits_pos': Array(-4.009868, dtype=float32),
+ 'training/logsumexp': Array(-0.8367119, dtype=float32),
+ 'training/obj_lifted': Array(4.776374, dtype=float32),
+ 'training/obj_moved': Array(4.8566604, dtype=float32),
+ 'training/sample_entropy': Array(0.53354794, dtype=float32),
+ 'training/sps': 22236.676482061746,
+ 'training/walltime': 434.28006744384766}
+
+Evaluation step 9:
+
+{'buffer_current_size': Array(9664, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(38.492188, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.84375, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(65.53667, dtype=float32),
+ 'eval/episode_obj_lifted': Array(269.92188, dtype=float32),
+ 'eval/episode_obj_moved': Array(241.00781, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(464.83423, dtype=float32),
+ 'eval/episode_success': Array(4.9375, dtype=float32),
+ 'eval/episode_success_rate': Array(0.1328125, dtype=float32),
+ 'eval/epoch_eval_time': 1.4112424850463867,
+ 'eval/sps': 4535.010862991157,
+ 'eval/walltime': 19.575980186462402,
+ 'training/actor_loss': Array(3.5398738, dtype=float32),
+ 'training/categorical_accuracy': Array(0.42829186, dtype=float32),
+ 'training/critic_loss': Array(3.207148, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9964025743179706,
+ 'training/env_steps': Array(9.895936e+06, dtype=float32),
+ 'training/learning_time_fraction': 0.0011986497949543083,
+ 'training/logits_neg': Array(-10.89286, dtype=float32),
+ 'training/logits_pos': Array(-3.9684923, dtype=float32),
+ 'training/logsumexp': Array(-0.8441274, dtype=float32),
+ 'training/obj_lifted': Array(4.8936214, dtype=float32),
+ 'training/obj_moved': Array(4.8589525, dtype=float32),
+ 'training/sample_entropy': Array(0.5224163, dtype=float32),
+ 'training/sps': 22461.33626291704,
+ 'training/walltime': 478.0459408760071}
+
+Evaluation step 10:
+
+{'buffer_current_size': Array(10000, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(30.625, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.7265625, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(68.654236, dtype=float32),
+ 'eval/episode_obj_lifted': Array(287.64844, dtype=float32),
+ 'eval/episode_obj_moved': Array(240.60156, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(455.58228, dtype=float32),
+ 'eval/episode_success': Array(3.109375, dtype=float32),
+ 'eval/episode_success_rate': Array(0.125, dtype=float32),
+ 'eval/epoch_eval_time': 1.3848333358764648,
+ 'eval/sps': 4621.49475622597,
+ 'eval/walltime': 20.960813522338867,
+ 'training/actor_loss': Array(3.4889634, dtype=float32),
+ 'training/categorical_accuracy': Array(0.43183494, dtype=float32),
+ 'training/critic_loss': Array(3.1589503, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9962712459298879,
+ 'training/env_steps': Array(1.0878976e+07, dtype=float32),
+ 'training/learning_time_fraction': 0.0012947750283285665,
+ 'training/logits_neg': Array(-10.952526, dtype=float32),
+ 'training/logits_pos': Array(-3.9267092, dtype=float32),
+ 'training/logsumexp': Array(-0.85218215, dtype=float32),
+ 'training/obj_lifted': Array(5.0349665, dtype=float32),
+ 'training/obj_moved': Array(4.8593154, dtype=float32),
+ 'training/sample_entropy': Array(0.50508094, dtype=float32),
+ 'training/sps': 22678.741487913,
+ 'training/walltime': 521.392261505127}
+
+Evaluation step 11:
+
+{'buffer_current_size': Array(10000, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(36.4375, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.7109375, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(65.36093, dtype=float32),
+ 'eval/episode_obj_lifted': Array(294.89844, dtype=float32),
+ 'eval/episode_obj_moved': Array(241.17969, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(463.8898, dtype=float32),
+ 'eval/episode_success': Array(3.140625, dtype=float32),
+ 'eval/episode_success_rate': Array(0.0546875, dtype=float32),
+ 'eval/epoch_eval_time': 1.4278285503387451,
+ 'eval/sps': 4482.330878228785,
+ 'eval/walltime': 22.388642072677612,
+ 'training/actor_loss': Array(3.4146373, dtype=float32),
+ 'training/categorical_accuracy': Array(0.43569338, dtype=float32),
+ 'training/critic_loss': Array(3.100911, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9963673539727903,
+ 'training/env_steps': Array(1.1862016e+07, dtype=float32),
+ 'training/learning_time_fraction': 0.0012090186884614116,
+ 'training/logits_neg': Array(-11.06018, dtype=float32),
+ 'training/logits_pos': Array(-3.863553, dtype=float32),
+ 'training/logsumexp': Array(-0.8465879, dtype=float32),
+ 'training/obj_lifted': Array(5.05424, dtype=float32),
+ 'training/obj_moved': Array(4.8562737, dtype=float32),
+ 'training/sample_entropy': Array(0.4926622, dtype=float32),
+ 'training/sps': 22640.820331400613,
+ 'training/walltime': 564.811182975769}
+
+Evaluation step 12:
+
+{'buffer_current_size': Array(10000, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(37.054688, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.734375, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(70.73702, dtype=float32),
+ 'eval/episode_obj_lifted': Array(302.01562, dtype=float32),
+ 'eval/episode_obj_moved': Array(238.73438, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(450.3812, dtype=float32),
+ 'eval/episode_success': Array(2.7890625, dtype=float32),
+ 'eval/episode_success_rate': Array(0.1171875, dtype=float32),
+ 'eval/epoch_eval_time': 1.3928277492523193,
+ 'eval/sps': 4594.968762961227,
+ 'eval/walltime': 23.78146982192993,
+ 'training/actor_loss': Array(3.3461986, dtype=float32),
+ 'training/categorical_accuracy': Array(0.43794763, dtype=float32),
+ 'training/critic_loss': Array(3.0438256, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9962625463616614,
+ 'training/env_steps': Array(1.2845056e+07, dtype=float32),
+ 'training/learning_time_fraction': 0.0012829492619379436,
+ 'training/logits_neg': Array(-11.230194, dtype=float32),
+ 'training/logits_pos': Array(-3.7983851, dtype=float32),
+ 'training/logsumexp': Array(-0.8373224, dtype=float32),
+ 'training/obj_lifted': Array(5.106056, dtype=float32),
+ 'training/obj_moved': Array(4.8590226, dtype=float32),
+ 'training/sample_entropy': Array(0.48309004, dtype=float32),
+ 'training/sps': 22905.288826908687,
+ 'training/walltime': 607.7287819385529}
+
+Evaluation step 13:
+
+{'buffer_current_size': Array(10000, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(28.085938, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.59375, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(73.248215, dtype=float32),
+ 'eval/episode_obj_lifted': Array(277.73438, dtype=float32),
+ 'eval/episode_obj_moved': Array(239.09375, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(442.23322, dtype=float32),
+ 'eval/episode_success': Array(4., dtype=float32),
+ 'eval/episode_success_rate': Array(0.1015625, dtype=float32),
+ 'eval/epoch_eval_time': 1.3877084255218506,
+ 'eval/sps': 4611.919825732316,
+ 'eval/walltime': 25.169178247451782,
+ 'training/actor_loss': Array(3.300352, dtype=float32),
+ 'training/categorical_accuracy': Array(0.4391907, dtype=float32),
+ 'training/critic_loss': Array(3.0043597, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9963219848356442,
+ 'training/env_steps': Array(1.3828096e+07, dtype=float32),
+ 'training/learning_time_fraction': 0.0012006923022839996,
+ 'training/logits_neg': Array(-11.334839, dtype=float32),
+ 'training/logits_pos': Array(-3.7564518, dtype=float32),
+ 'training/logsumexp': Array(-0.8346522, dtype=float32),
+ 'training/obj_lifted': Array(5.003577, dtype=float32),
+ 'training/obj_moved': Array(4.8576155, dtype=float32),
+ 'training/sample_entropy': Array(0.4309749, dtype=float32),
+ 'training/sps': 23145.0502065666,
+ 'training/walltime': 650.2017941474915}
+
+Evaluation step 14:
+
+{'buffer_current_size': Array(10000, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(37.382812, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.7109375, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(68.2048, dtype=float32),
+ 'eval/episode_obj_lifted': Array(306.6875, dtype=float32),
+ 'eval/episode_obj_moved': Array(239.98438, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(460.55396, dtype=float32),
+ 'eval/episode_success': Array(14.09375, dtype=float32),
+ 'eval/episode_success_rate': Array(0.296875, dtype=float32),
+ 'eval/epoch_eval_time': 1.375819206237793,
+ 'eval/sps': 4651.773991076151,
+ 'eval/walltime': 26.544997453689575,
+ 'training/actor_loss': Array(3.2777588, dtype=float32),
+ 'training/categorical_accuracy': Array(0.43875122, dtype=float32),
+ 'training/critic_loss': Array(2.9835563, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9963094351913779,
+ 'training/env_steps': Array(1.4811136e+07, dtype=float32),
+ 'training/learning_time_fraction': 0.0012435607884911306,
+ 'training/logits_neg': Array(-11.3937, dtype=float32),
+ 'training/logits_pos': Array(-3.7341175, dtype=float32),
+ 'training/logsumexp': Array(-0.8327192, dtype=float32),
+ 'training/obj_lifted': Array(4.971394, dtype=float32),
+ 'training/obj_moved': Array(4.856823, dtype=float32),
+ 'training/sample_entropy': Array(0.38308424, dtype=float32),
+ 'training/sps': 22945.131208924406,
+ 'training/walltime': 693.0448701381683}
+
+Evaluation step 15:
+
+{'buffer_current_size': Array(10000, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(31.664062, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.6953125, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(68.39515, dtype=float32),
+ 'eval/episode_obj_lifted': Array(302.35156, dtype=float32),
+ 'eval/episode_obj_moved': Array(240.02344, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(457.74384, dtype=float32),
+ 'eval/episode_success': Array(8.5, dtype=float32),
+ 'eval/episode_success_rate': Array(0.296875, dtype=float32),
+ 'eval/epoch_eval_time': 1.356433629989624,
+ 'eval/sps': 4718.255179244528,
+ 'eval/walltime': 27.9014310836792,
+ 'training/actor_loss': Array(3.2371607, dtype=float32),
+ 'training/categorical_accuracy': Array(0.4400177, dtype=float32),
+ 'training/critic_loss': Array(2.9518876, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9961729861250881,
+ 'training/env_steps': Array(1.5794176e+07, dtype=float32),
+ 'training/learning_time_fraction': 0.0013431508641882867,
+ 'training/logits_neg': Array(-11.451637, dtype=float32),
+ 'training/logits_pos': Array(-3.7015572, dtype=float32),
+ 'training/logsumexp': Array(-0.83185506, dtype=float32),
+ 'training/obj_lifted': Array(4.96202, dtype=float32),
+ 'training/obj_moved': Array(4.855571, dtype=float32),
+ 'training/sample_entropy': Array(0.29660633, dtype=float32),
+ 'training/sps': 23098.54341634036,
+ 'training/walltime': 735.6033978462219}
+
+Evaluation step 16:
+
+{'buffer_current_size': Array(10000, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(30.148438, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.640625, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(70.79106, dtype=float32),
+ 'eval/episode_obj_lifted': Array(283.91406, dtype=float32),
+ 'eval/episode_obj_moved': Array(238.86719, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(450.51935, dtype=float32),
+ 'eval/episode_success': Array(7.171875, dtype=float32),
+ 'eval/episode_success_rate': Array(0.1640625, dtype=float32),
+ 'eval/epoch_eval_time': 1.3686418533325195,
+ 'eval/sps': 4676.168556745928,
+ 'eval/walltime': 29.27007293701172,
+ 'training/actor_loss': Array(3.2123103, dtype=float32),
+ 'training/categorical_accuracy': Array(0.43985903, dtype=float32),
+ 'training/critic_loss': Array(2.9280457, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9962384760669858,
+ 'training/env_steps': Array(1.6777216e+07, dtype=float32),
+ 'training/learning_time_fraction': 0.001298338855790856,
+ 'training/logits_neg': Array(-11.474829, dtype=float32),
+ 'training/logits_pos': Array(-3.6785443, dtype=float32),
+ 'training/logsumexp': Array(-0.83285964, dtype=float32),
+ 'training/obj_lifted': Array(4.873142, dtype=float32),
+ 'training/obj_moved': Array(4.85393, dtype=float32),
+ 'training/sample_entropy': Array(0.25523156, dtype=float32),
+ 'training/sps': 22919.535243517414,
+ 'training/walltime': 778.4943199157715}
+
+Evaluation step 17:
+
+{'buffer_current_size': Array(10000, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(39.304688, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.640625, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(74.322716, dtype=float32),
+ 'eval/episode_obj_lifted': Array(298.8047, dtype=float32),
+ 'eval/episode_obj_moved': Array(236.83594, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(440.1408, dtype=float32),
+ 'eval/episode_success': Array(11.9453125, dtype=float32),
+ 'eval/episode_success_rate': Array(0.2890625, dtype=float32),
+ 'eval/epoch_eval_time': 1.363312005996704,
+ 'eval/sps': 4694.449965854311,
+ 'eval/walltime': 30.633384943008423,
+ 'training/actor_loss': Array(3.1807785, dtype=float32),
+ 'training/categorical_accuracy': Array(0.43974203, dtype=float32),
+ 'training/critic_loss': Array(2.902713, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9963259643047508,
+ 'training/env_steps': Array(1.7760256e+07, dtype=float32),
+ 'training/learning_time_fraction': 0.001215953393084318,
+ 'training/logits_neg': Array(-11.503658, dtype=float32),
+ 'training/logits_pos': Array(-3.6517234, dtype=float32),
+ 'training/logsumexp': Array(-0.8312741, dtype=float32),
+ 'training/obj_lifted': Array(4.8675966, dtype=float32),
+ 'training/obj_moved': Array(4.852412, dtype=float32),
+ 'training/sample_entropy': Array(0.20466241, dtype=float32),
+ 'training/sps': 23061.125160931184,
+ 'training/walltime': 821.1219017505646}
+
+Evaluation step 18:
+
+{'buffer_current_size': Array(10000, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(38.703125, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.7109375, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(65.548515, dtype=float32),
+ 'eval/episode_obj_lifted': Array(302.34375, dtype=float32),
+ 'eval/episode_obj_moved': Array(239.02344, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(468.55603, dtype=float32),
+ 'eval/episode_success': Array(17.640625, dtype=float32),
+ 'eval/episode_success_rate': Array(0.359375, dtype=float32),
+ 'eval/epoch_eval_time': 1.3794360160827637,
+ 'eval/sps': 4639.577280412266,
+ 'eval/walltime': 32.01282095909119,
+ 'training/actor_loss': Array(3.147943, dtype=float32),
+ 'training/categorical_accuracy': Array(0.44163007, dtype=float32),
+ 'training/critic_loss': Array(2.8733697, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9962124851506425,
+ 'training/env_steps': Array(1.8743296e+07, dtype=float32),
+ 'training/learning_time_fraction': 0.0012052461908924515,
+ 'training/logits_neg': Array(-11.514045, dtype=float32),
+ 'training/logits_pos': Array(-3.6225748, dtype=float32),
+ 'training/logsumexp': Array(-0.83167255, dtype=float32),
+ 'training/obj_lifted': Array(4.915143, dtype=float32),
+ 'training/obj_moved': Array(4.8514695, dtype=float32),
+ 'training/sample_entropy': Array(0.15562537, dtype=float32),
+ 'training/sps': 23006.741950523778,
+ 'training/walltime': 863.8502464294434}
+
+Evaluation step 19:
+
+{'buffer_current_size': Array(10000, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(50.640625, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.78125, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(65.50763, dtype=float32),
+ 'eval/episode_obj_lifted': Array(302.65625, dtype=float32),
+ 'eval/episode_obj_moved': Array(240.25, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(470.68417, dtype=float32),
+ 'eval/episode_success': Array(21.742188, dtype=float32),
+ 'eval/episode_success_rate': Array(0.390625, dtype=float32),
+ 'eval/epoch_eval_time': 1.3643131256103516,
+ 'eval/sps': 4691.005224432505,
+ 'eval/walltime': 33.37713408470154,
+ 'training/actor_loss': Array(3.1318207, dtype=float32),
+ 'training/categorical_accuracy': Array(0.44022322, dtype=float32),
+ 'training/critic_loss': Array(2.8585424, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9961820490151719,
+ 'training/env_steps': Array(1.9726336e+07, dtype=float32),
+ 'training/learning_time_fraction': 0.0013385380643761238,
+ 'training/logits_neg': Array(-11.506521, dtype=float32),
+ 'training/logits_pos': Array(-3.606505, dtype=float32),
+ 'training/logsumexp': Array(-0.8303098, dtype=float32),
+ 'training/obj_lifted': Array(4.90777, dtype=float32),
+ 'training/obj_moved': Array(4.8504186, dtype=float32),
+ 'training/sample_entropy': Array(0.13005859, dtype=float32),
+ 'training/sps': 23019.31181079402,
+ 'training/walltime': 906.5552589893341}
+
+Evaluation step 20:
+
+{'buffer_current_size': Array(10000, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(36.148438, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.75, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(67.43586, dtype=float32),
+ 'eval/episode_obj_lifted': Array(301.72656, dtype=float32),
+ 'eval/episode_obj_moved': Array(240.71094, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(461.9663, dtype=float32),
+ 'eval/episode_success': Array(10.0859375, dtype=float32),
+ 'eval/episode_success_rate': Array(0.3203125, dtype=float32),
+ 'eval/epoch_eval_time': 1.351752758026123,
+ 'eval/sps': 4734.593631860242,
+ 'eval/walltime': 34.72888684272766,
+ 'training/actor_loss': Array(3.101345, dtype=float32),
+ 'training/categorical_accuracy': Array(0.4411367, dtype=float32),
+ 'training/critic_loss': Array(2.8351974, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9962423196665794,
+ 'training/env_steps': Array(2.0709376e+07, dtype=float32),
+ 'training/learning_time_fraction': 0.0012852467830431582,
+ 'training/logits_neg': Array(-11.523373, dtype=float32),
+ 'training/logits_pos': Array(-3.580084, dtype=float32),
+ 'training/logsumexp': Array(-0.82670414, dtype=float32),
+ 'training/obj_lifted': Array(4.881815, dtype=float32),
+ 'training/obj_moved': Array(4.850469, dtype=float32),
+ 'training/sample_entropy': Array(0.10024625, dtype=float32),
+ 'training/sps': 23003.981457350925,
+ 'training/walltime': 949.288731098175}
+
+Evaluation step 21:
+
+{'buffer_current_size': Array(10000, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(62.09375, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.8125, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(61.927925, dtype=float32),
+ 'eval/episode_obj_lifted': Array(313.21875, dtype=float32),
+ 'eval/episode_obj_moved': Array(240.09375, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(483.9627, dtype=float32),
+ 'eval/episode_success': Array(35.890625, dtype=float32),
+ 'eval/episode_success_rate': Array(0.4765625, dtype=float32),
+ 'eval/epoch_eval_time': 1.4039928913116455,
+ 'eval/sps': 4558.4276384910745,
+ 'eval/walltime': 36.13287973403931,
+ 'training/actor_loss': Array(3.0795994, dtype=float32),
+ 'training/categorical_accuracy': Array(0.4398397, dtype=float32),
+ 'training/critic_loss': Array(2.8181074, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9961940013838488,
+ 'training/env_steps': Array(2.1692416e+07, dtype=float32),
+ 'training/learning_time_fraction': 0.0013314137047435901,
+ 'training/logits_neg': Array(-11.52453, dtype=float32),
+ 'training/logits_pos': Array(-3.5609536, dtype=float32),
+ 'training/logsumexp': Array(-0.8243255, dtype=float32),
+ 'training/obj_lifted': Array(4.856453, dtype=float32),
+ 'training/obj_moved': Array(4.8526015, dtype=float32),
+ 'training/sample_entropy': Array(0.09304407, dtype=float32),
+ 'training/sps': 23083.379670786577,
+ 'training/walltime': 991.8752160072327}
+
+Evaluation step 22:
+
+{'buffer_current_size': Array(10000, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(48.804688, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.828125, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(65.124435, dtype=float32),
+ 'eval/episode_obj_lifted': Array(313.76562, dtype=float32),
+ 'eval/episode_obj_moved': Array(240.29688, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(472.56287, dtype=float32),
+ 'eval/episode_success': Array(22.523438, dtype=float32),
+ 'eval/episode_success_rate': Array(0.4765625, dtype=float32),
+ 'eval/epoch_eval_time': 1.3479640483856201,
+ 'eval/sps': 4747.901108835147,
+ 'eval/walltime': 37.48084378242493,
+ 'training/actor_loss': Array(3.0607169, dtype=float32),
+ 'training/categorical_accuracy': Array(0.4404165, dtype=float32),
+ 'training/critic_loss': Array(2.8023577, dtype=float32),
+ 'training/data_collection_time_fraction': 0.996297877143176,
+ 'training/env_steps': Array(2.2675456e+07, dtype=float32),
+ 'training/learning_time_fraction': 0.0012404512648881648,
+ 'training/logits_neg': Array(-11.518683, dtype=float32),
+ 'training/logits_pos': Array(-3.5440977, dtype=float32),
+ 'training/logsumexp': Array(-0.8230524, dtype=float32),
+ 'training/obj_lifted': Array(4.8398113, dtype=float32),
+ 'training/obj_moved': Array(4.852027, dtype=float32),
+ 'training/sample_entropy': Array(0.0865958, dtype=float32),
+ 'training/sps': 22996.635479157223,
+ 'training/walltime': 1034.62233877182}
+
+Evaluation step 23:
+
+{'buffer_current_size': Array(10000, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(55.195312, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.8125, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(62.68957, dtype=float32),
+ 'eval/episode_obj_lifted': Array(315.59375, dtype=float32),
+ 'eval/episode_obj_moved': Array(238.59375, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(481.3462, dtype=float32),
+ 'eval/episode_success': Array(28.53125, dtype=float32),
+ 'eval/episode_success_rate': Array(0.5, dtype=float32),
+ 'eval/epoch_eval_time': 1.3771147727966309,
+ 'eval/sps': 4647.397679862909,
+ 'eval/walltime': 38.85795855522156,
+ 'training/actor_loss': Array(3.0381083, dtype=float32),
+ 'training/categorical_accuracy': Array(0.44081628, dtype=float32),
+ 'training/critic_loss': Array(2.7807171, dtype=float32),
+ 'training/data_collection_time_fraction': 0.9960928918909764,
+ 'training/env_steps': Array(2.3658496e+07, dtype=float32),
+ 'training/learning_time_fraction': 0.0014262147545227389,
+ 'training/logits_neg': Array(-11.530603, dtype=float32),
+ 'training/logits_pos': Array(-3.524469, dtype=float32),
+ 'training/logsumexp': Array(-0.825641, dtype=float32),
+ 'training/obj_lifted': Array(4.8687463, dtype=float32),
+ 'training/obj_moved': Array(4.8521757, dtype=float32),
+ 'training/sample_entropy': Array(0.06528077, dtype=float32),
+ 'training/sps': 22994.689398507504,
+ 'training/walltime': 1077.3730792999268}
+
+Evaluation step 24:
+
+{'buffer_current_size': Array(10000, dtype=int32),
+ 'eval/avg_episode_length': Array(50., dtype=float32),
+ 'eval/episode_easy_success': Array(57.101562, dtype=float32),
+ 'eval/episode_easy_success_rate': Array(0.78125, dtype=float32),
+ 'eval/episode_obj_goal_dist': Array(64.97105, dtype=float32),
+ 'eval/episode_obj_lifted': Array(302.70312, dtype=float32),
+ 'eval/episode_obj_moved': Array(242.24219, dtype=float32),
+ 'eval/episode_out_of_bounds': Array(0., dtype=float32),
+ 'eval/episode_reward': Array(473.69235, dtype=float32),
+ 'eval/episode_success': Array(29.078125, dtype=float32),
+ 'eval/episode_success_rate': Array(0.40625, dtype=float32),
+ 'eval/epoch_eval_time': 1.356139898300171,
+ 'eval/sps': 4719.27712474352,
+ 'eval/walltime': 40.21409845352173,
+ 'training/actor_loss': Array(3.0285537, dtype=float32),
+ 'training/categorical_accuracy': Array(0.4407186, dtype=float32),
+ 'training/critic_loss': Array(2.774187, dtype=float32),
+ 'training/data_collection_time_fraction': 0.996324458303453,
+ 'training/env_steps': Array(2.4641536e+07, dtype=float32),
+ 'training/learning_time_fraction': 0.00121629425951511,
+ 'training/logits_neg': Array(-11.519264, dtype=float32),
+ 'training/logits_pos': Array(-3.519311, dtype=float32),
+ 'training/logsumexp': Array(-0.8272662, dtype=float32),
+ 'training/obj_lifted': Array(4.901085, dtype=float32),
+ 'training/obj_moved': Array(4.8513594, dtype=float32),
+ 'training/sample_entropy': Array(0.0499585, dtype=float32),
+ 'training/sps': 23058.362434550105,
+ 'training/walltime': 1120.0057685375214}
+Traceback (most recent call last):
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/mujoco/mjx/third_party/warp/jax_experimental/ffi.py", line 645, in ffi_callback
+    self.func(*arg_list)
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/mujoco/mjx/warp/ffi.py", line 110, in func_wrapper
+    return func(*unflat_args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/mujoco/mjx/warp/ffi.py", line 181, in wrapper
+    return func(*args)
+           ^^^^^^^^^^^
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/mujoco/mjx/warp/forward.py", line 3066, in _step_shim
+    mjwarp.step(_m, _d)
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/mujoco/mjx/third_party/mujoco_warp/_src/warp_util.py", line 100, in wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/mujoco/mjx/third_party/mujoco_warp/_src/forward.py", line 1015, in step
+    forward(m, d)
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/mujoco/mjx/third_party/mujoco_warp/_src/warp_util.py", line 100, in wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/mujoco/mjx/third_party/mujoco_warp/_src/forward.py", line 1006, in forward
+    solver.solve(m, d)
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/mujoco/mjx/third_party/mujoco_warp/_src/warp_util.py", line 100, in wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/mujoco/mjx/third_party/mujoco_warp/_src/solver.py", line 1996, in solve
+    _solve(m, d)
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/mujoco/mjx/third_party/mujoco_warp/_src/solver.py", line 2026, in _solve
+    wp.capture_while(
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/warp/context.py", line 7192, in capture_while
+    raise RuntimeError(runtime.get_error_string())
+RuntimeError: Stream is not capturing
+
+[1;34mwandb[0m: 
+[1;34mwandb[0m: You can sync this run to the cloud by running:
+[1;34mwandb[0m: [1mwandb sync wandb/offline-run-20260501_145435-z378c1x2[0m
+Job completed.

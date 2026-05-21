@@ -1,0 +1,23 @@
+/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/tyro/_parsers.py:353: UserWarning: The field `env-episode-length` is annotated with type `<class 'int'>`, but the default value `None` has type `<class 'NoneType'>`. We'll try to handle this gracefully, but it may cause unexpected behavior.
+  warnings.warn(message)
+wandb: Tracking run with wandb version 0.26.0
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in wandb/offline-run-20260501_182126-rq7da1ix
+Warp CUDA error 901: operation failed due to a previous error during capture (in function wp_cuda_launch_kernel, /builds/omniverse/warp/warp/native/warp.cu:4189)
+Warp CUDA error 901: operation failed due to a previous error during capture (in function wp_cuda_graph_pause_capture, /builds/omniverse/warp/warp/native/warp.cu:2948)
+Warp CUDA error 1: invalid argument (in function wp_cuda_graph_destroy, /builds/omniverse/warp/warp/native/warp.cu:3430)
+Traceback (most recent call last):
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/crl_ema.py", line 468, in <module>
+    main(args)
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/crl_ema.py", line 436, in main
+    jax.tree_util.tree_map(lambda x: x.block_until_ready(), metrics)
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/jax/_src/tree_util.py", line 397, in tree_map
+    return treedef.unflatten(f(*xs) for xs in zip(*all_leaves))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/jax/_src/tree_util.py", line 397, in <genexpr>
+    return treedef.unflatten(f(*xs) for xs in zip(*all_leaves))
+                             ^^^^^^
+  File "/scratch/gpfs/DANQIC/vedantbadoni/builderbench/crl_ema.py", line 436, in <lambda>
+    jax.tree_util.tree_map(lambda x: x.block_until_ready(), metrics)
+                                     ^^^^^^^^^^^^^^^^^^^^^
+jax.errors.JaxRuntimeError: UNKNOWN: FFI callback error: RuntimeError: Warp CUDA error 901: operation failed due to a previous error during capture (in function wp_cuda_graph_pause_capture, /builds/omniverse/warp/warp/native/warp.cu:2948)

@@ -1,0 +1,38 @@
+/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/tyro/_parsers.py:353: UserWarning: The field `env-episode-length` is annotated with type `<class 'int'>`, but the default value `None` has type `<class 'NoneType'>`. We'll try to handle this gracefully, but it may cause unexpected behavior.
+  warnings.warn(message)
+wandb: Tracking run with wandb version 0.26.0
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in wandb/offline-run-20260507_162046-def6dsoz
+/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/jax/_src/abstract_arrays.py:144: RuntimeWarning: overflow encountered in cast
+  return literals.TypedNdArray(np.asarray(x, dtype))
+W0507 16:21:09.238636  887458 autotuner.cc:637] No reference output found even though buffer checking 
+wandb: 
+wandb: Run history:
+wandb:            buffer_current_size ▁▆██████████████████████████████████████
+wandb:        eval/avg_episode_length ████████████████████████████▃██████▇▁▄▂█
+wandb:      eval/episode_easy_success ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: eval/episode_easy_success_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:     eval/episode_obj_goal_dist █▇█▅▅▅██▇▇▆▅▇▇▆▅▆▇▆▅▆▄▄▄▄▄▄▄▃▄▃▄▃▃▃▃▂▂▁▁
+wandb:        eval/episode_obj_lifted ▂▁▃▃▁▃▂▃▃▃▂▂▁▂▂▄▂▃▄▅▄▃▄▂▃▂▂▃▃▃▃▃▃▃▄▄▄▅▅█
+wandb:         eval/episode_obj_moved ▁▇▆▅▇▆▆▇▆▆▆▆▆▇▆▇▇▇██▇██████████▇██▇▇▇█▇█
+wandb:     eval/episode_out_of_bounds ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:            eval/episode_reward ▂▂▁▁▄▂▃▁▁▂▂▃▄▂▂▁▃▁▃▃▃▄▄▄▄▄▄▄▅▄▅▅▆▆▆▆▆▇██
+wandb:           eval/episode_success ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                            +18 ...
+wandb: 
+wandb: Run summary:
+wandb:            buffer_current_size 10000
+wandb:        eval/avg_episode_length 80
+wandb:      eval/episode_easy_success 0
+wandb: eval/episode_easy_success_rate 0
+wandb:     eval/episode_obj_goal_dist 367.55396
+wandb:        eval/episode_obj_lifted 621.47656
+wandb:         eval/episode_obj_moved 390.52344
+wandb:     eval/episode_out_of_bounds 0
+wandb:            eval/episode_reward 986.02344
+wandb:           eval/episode_success 0
+wandb:                            +18 ...
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync wandb/offline-run-20260507_162046-def6dsoz
+wandb: Find logs at: wandb/offline-run-20260507_162046-def6dsoz/logs

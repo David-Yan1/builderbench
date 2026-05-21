@@ -1,0 +1,38 @@
+/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/tyro/_parsers.py:353: UserWarning: The field `env-episode-length` is annotated with type `<class 'int'>`, but the default value `None` has type `<class 'NoneType'>`. We'll try to handle this gracefully, but it may cause unexpected behavior.
+  warnings.warn(message)
+wandb: Tracking run with wandb version 0.26.0
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in wandb/offline-run-20260502_030325-98lbkcoa
+/scratch/gpfs/DANQIC/vedantbadoni/builderbench/uv_env/lib/python3.11/site-packages/jax/_src/abstract_arrays.py:144: RuntimeWarning: overflow encountered in cast
+  return literals.TypedNdArray(np.asarray(x, dtype))
+E0502 03:03:38.593060 1566724 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+wandb: 
+wandb: Run history:
+wandb:            buffer_current_size ▁▃▅▇████████████████████████████████████
+wandb:        eval/avg_episode_length █████████████████████▁██████████████████
+wandb:      eval/episode_easy_success ▅██▇▇▂▂▁▁▁▄▁▄▂▃▄▃▅▂▂▃▃▄▂▃▄▃▂▂▃▃▄▃▂▂▃▂▂▂▂
+wandb: eval/episode_easy_success_rate ████▇▅▅▃▃▂▁▃▃▅▂▆▄▅▃▅▃▆▅▄▅▄▃▄▃▃▄▄▄▃▅▅▂▃▃▄
+wandb:     eval/episode_obj_goal_dist ▅▂▁▂▁▄▅▆█▇█▅▇▅▆▆▄▅▃▅▆▆▅▇▅▅▆▆▆▇▅▆▆▆▆▆▇▆▆▆
+wandb:        eval/episode_obj_lifted ▁▄▆▆▇█▇█▇▇██▇███████████████████████████
+wandb:         eval/episode_obj_moved █▇▇▅▆▃▂▃▂▃▁▄▃▃▁▂▄▃▂▃▂▁▂▃▃▃▂▂▃▃▃▂▂▂▃▃▃▃▃▂
+wandb:     eval/episode_out_of_bounds ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:            eval/episode_reward ▃▇█▇█▄▄▃▁▂▁▄▂▄▃▃▅▄▆▄▄▃▃▄▃▅▅▃▂▂▃▄▄▃▂▃▂▃▃▃
+wandb:           eval/episode_success ▁▄▄▇▇▄▃▄▃▃▃▆▃▆▄▄▆▅█▅▆▅▅▄▆▇▅▄▄▅▅▆▄▃▅▄▄▄▄▄
+wandb:                            +18 ...
+wandb: 
+wandb: Run summary:
+wandb:            buffer_current_size 10000
+wandb:        eval/avg_episode_length 40
+wandb:      eval/episode_easy_success 43.82031
+wandb: eval/episode_easy_success_rate 0.84375
+wandb:     eval/episode_obj_goal_dist 32.03623
+wandb:        eval/episode_obj_lifted 187.32031
+wandb:         eval/episode_obj_moved 185.40625
+wandb:     eval/episode_out_of_bounds 0
+wandb:            eval/episode_reward 260.48654
+wandb:           eval/episode_success 33.09375
+wandb:                            +18 ...
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync wandb/offline-run-20260502_030325-98lbkcoa
+wandb: Find logs at: wandb/offline-run-20260502_030325-98lbkcoa/logs
